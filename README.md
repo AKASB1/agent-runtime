@@ -48,7 +48,9 @@ python -m pytest -q
 
 In Git Bash on Windows, activate with `source .venv/Scripts/activate`. Run the shell scripts through `bash`, or run `chmod +x scripts/*.sh` once.
 
-Then run the demo and the scripted agent with the environment's Python:
+The PowerShell setup script installs the package without activating `.venv` in your current shell. Run `.\.venv\Scripts\Activate.ps1` there, or replace `python` with `.\.venv\Scripts\python.exe` in the demo and CLI commands below.
+
+Run the demo and the scripted agent with the environment's Python:
 
 ```bash
 python scripts/demo.py
